@@ -4,6 +4,8 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
+### [Télécharger Exfil Companion 21 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+
 ## Ce qu'elle fait
 
 - Cartes interactives : extractions, transits, spawns, boss, portes verrouillées et leurs clés.
@@ -13,7 +15,7 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 ## Installer
 
-1. Ouvre [la dernière version](../../releases/latest) et télécharge `ExfilCompanion-Setup.exe`.
+1. Télécharge [`ExfilCompanion-Setup.exe`](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe).
 2. Lance le fichier et choisis le dossier d'installation. L'application cherche ensuite Tarkov toute seule. Si elle ne le trouve pas, elle te demande où il est.
 
 Il faut Windows 10 ou 11 en 64 bits et une connexion Internet. Les droits d'administrateur ne sont pas nécessaires.
@@ -35,7 +37,13 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Le résultat doit être identique à l'empreinte écrite sur la page de la version. S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
+   Pour la version 21, le résultat doit être exactement :
+
+   ```
+   a92eb20e67206e8fafbefe49ebecbcba911aa0d159ad9a5c96fbfb5141cc6c1e
+   ```
+
+   S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
 3. **Fais-le analyser si tu veux un autre avis**, par exemple sur [VirusTotal](https://www.virustotal.com).
 
 Si SmartScreen s'affiche et que l'empreinte est la bonne, tu peux choisir « Informations complémentaires », puis « Exécuter quand même ».
