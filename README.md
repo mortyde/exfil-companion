@@ -1,16 +1,17 @@
 # Exfil Companion
 
-Une application Windows gratuite pour accompagner tes parties d'Escape from Tarkov, sur ton deuxième écran ou par-dessus le jeu.
+Une application Windows gratuite pour accompagner tes parties d'Escape from Tarkov, sur ton deuxième écran, par-dessus le jeu ou sur ton téléphone.
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 22 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 25 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
 
 ## Ce qu'elle fait
 
 - Cartes interactives : extractions, transits, spawns, boss, portes verrouillées et leurs clés.
 - Quêtes synchronisées en PvP, en PvE et en saisonnier.
 - Tableau des munitions, objets à garder pour Kappa, derniers signalements des Goons.
+- Carte et quêtes en temps réel sur ton téléphone, avec un simple QR code.
 - Interface en français, anglais, espagnol, portugais et russe.
 
 ## Installer
@@ -19,6 +20,20 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 2. Lance le fichier et choisis le dossier d'installation. L'application cherche ensuite Tarkov toute seule. Si elle ne le trouve pas, elle te demande où il est.
 
 Il faut Windows 10 ou 11 en 64 bits et une connexion Internet. Les droits d'administrateur ne sont pas nécessaires.
+
+## Sur ton téléphone
+
+Pour ceux qui ont un seul écran ou une petite configuration : la carte, tes quêtes synchronisées, les Goons, Kappa et les munitions s'affichent sur ton téléphone ou ta tablette, Android ou iPhone. Il n'y a rien à installer dessus.
+
+1. Sur le PC, clique sur **« Sur mon téléphone »**, en haut à gauche, puis sur **« Activer »**.
+2. Si Windows demande d'autoriser l'application sur le réseau, accepte. Sinon, le téléphone ne pourra pas se connecter. La demande peut revenir après une mise à jour.
+3. Scanne le QR code avec le téléphone, connecté au même Wi-Fi ou au même réseau que le PC.
+
+Tu peux ensuite fermer la fenêtre du PC et garder seulement le téléphone : l'application continue de lire tes quêtes. Le bouton « Agrandir » affiche la carte en plein écran.
+
+- **Ne montre pas le QR code en stream.** Il donne accès à ta carte et à tes quêtes aux appareils de ton réseau. « Changer le code » déconnecte tous les téléphones.
+- **Rien ne s'ouvre ?** Vérifie que le téléphone est sur le même réseau, sans VPN ni Wi-Fi invité, et que le pare-feu de Windows autorise Exfil Companion.
+- Cette fonction est désactivée tant que tu ne l'actives pas. Elle passe par ton réseau local, sans chiffrement : utilise-la chez toi, pas sur un Wi-Fi public.
 
 ## L'ouvrir par-dessus le jeu
 
@@ -48,10 +63,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 22, le résultat doit être exactement :
+   Pour la version 25, le résultat doit être exactement :
 
    ```
-   d1db3934db6aa65c1ff9b3ec5cc27f418af5769a098821a33cf54dca8e5347ec
+   9c6b6849f2f0a64fab598b77c8d28fd217377056dfb65eeb5dc44aa968ebf5f1
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
@@ -65,6 +80,7 @@ Si SmartScreen s'affiche et que l'empreinte est la bonne, tu peux choisir « Inf
 
 - Elle lit les fichiers journaux que Tarkov écrit sur ton disque. C'est ainsi qu'elle connaît tes quêtes et ta map.
 - Pour le raccourci en jeu, elle regarde quel programme est devant et si ta touche est enfoncée.
+- Si tu actives la carte sur téléphone, elle répond aux appareils de ton réseau local qui ont lu le QR code. Ils ne peuvent ni voir tes fichiers, ni changer les réglages du PC.
 - Elle ne modifie aucun fichier du jeu, ne lit pas sa mémoire et ne montre pas ta position sur la carte.
 - Elle se lance avec Windows, s'ouvre avec Tarkov et se ferme avec lui.
 - Elle télécharge des cartes, des images et des données sur Internet, surtout depuis tarkov.dev. Elle n'a pas de compte et n'envoie ni tes journaux ni tes quêtes.
