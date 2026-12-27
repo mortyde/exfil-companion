@@ -4,7 +4,7 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 21 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 22 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
 
 ## Ce qu'elle fait
 
@@ -19,6 +19,17 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 2. Lance le fichier et choisis le dossier d'installation. L'application cherche ensuite Tarkov toute seule. Si elle ne le trouve pas, elle te demande où il est.
 
 Il faut Windows 10 ou 11 en 64 bits et une connexion Internet. Les droits d'administrateur ne sont pas nécessaires.
+
+## L'ouvrir par-dessus le jeu
+
+Pratique avec un seul écran : devant Tarkov, appuie sur **F1** pour afficher l'application par-dessus le jeu, puis encore une fois pour la ranger. Tu peux choisir une autre touche dans « Affichage de la carte », à la ligne « Ouvrir en jeu ».
+
+Pour que ça marche :
+
+- Tarkov doit être en mode **sans bordure**.
+- Tarkov et son launcher doivent être lancés **sans le mode administrateur**. Sinon, Windows empêche l'application de recevoir la touche. Ferme les deux, puis relance-les normalement.
+
+Si rien ne s'ouvre, regarde la ligne sous « Ouvrir en jeu » : elle indique si Tarkov a été vu et si la touche a été reçue.
 
 ## Windows ou l'antivirus affiche une alerte
 
@@ -37,10 +48,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 21, le résultat doit être exactement :
+   Pour la version 22, le résultat doit être exactement :
 
    ```
-   a92eb20e67206e8fafbefe49ebecbcba911aa0d159ad9a5c96fbfb5141cc6c1e
+   d1db3934db6aa65c1ff9b3ec5cc27f418af5769a098821a33cf54dca8e5347ec
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
@@ -53,6 +64,7 @@ Si SmartScreen s'affiche et que l'empreinte est la bonne, tu peux choisir « Inf
 ## Ce qu'elle fait sur ton PC
 
 - Elle lit les fichiers journaux que Tarkov écrit sur ton disque. C'est ainsi qu'elle connaît tes quêtes et ta map.
+- Pour le raccourci en jeu, elle regarde quel programme est devant et si ta touche est enfoncée.
 - Elle ne modifie aucun fichier du jeu, ne lit pas sa mémoire et ne montre pas ta position sur la carte.
 - Elle se lance avec Windows, s'ouvre avec Tarkov et se ferme avec lui.
 - Elle télécharge des cartes, des images et des données sur Internet, surtout depuis tarkov.dev. Elle n'a pas de compte et n'envoie ni tes journaux ni tes quêtes.
