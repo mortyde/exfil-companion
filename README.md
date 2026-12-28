@@ -4,12 +4,38 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 25 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 30 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+
+## Nouveautés de la version 30
+
+**Quêtes d'histoire**
+
+- Les 10 chapitres sont dans l'application, étape par étape, avec des étoiles roses sur la carte.
+- Une seule étape est affichée à la fois pour chaque chapitre. Le reste se déplie si tu en as besoin.
+- Les grandes parties avancent toutes seules, d'après les journaux du jeu. Les petites étapes se cochent à la main, parce que le jeu ne les écrit pas dans ses journaux.
+- Un avertissement s'affiche avant chaque choix définitif, avec ce que chaque option change pour la suite.
+
+**Prestige**
+
+- Les conditions des 6 niveaux, avec ce qu'il te reste à remplir. Le prestige n'est pas proposé en saisonnier.
+
+**Documents du pass, saison 2**
+
+- Ils remplacent ceux de la saison 1. Chaque document a son propre logo sur la carte, que tu peux masquer.
+- Pour l'instant : Point zéro, Usine et Bois. Les autres cartes se rempliront au fur et à mesure que la communauté trouve les emplacements.
+
+**Mises à jour**
+
+- L'application affiche les nouveautés après chaque mise à jour, et te prévient quand une nouvelle version sort pendant que tu joues.
+
+Le suivi de l'histoire a surtout été essayé en PvE, et certains endroits n'ont qu'une seule source. Si une étape ou un point te semble faux, signale-le dans [Issues](../../issues).
 
 ## Ce qu'elle fait
 
 - Cartes interactives : extractions, transits, spawns, boss, portes verrouillées et leurs clés.
 - Quêtes synchronisées en PvP, en PvE et en saisonnier.
+- Quêtes d'histoire guidées étape par étape, et conditions de chaque prestige.
+- Emplacements des documents du pass de la saison en cours.
 - Tableau des munitions, objets à garder pour Kappa, derniers signalements des Goons.
 - Carte et quêtes en temps réel sur ton téléphone, avec un simple QR code.
 - Interface en français, anglais, espagnol, portugais et russe.
@@ -63,10 +89,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 25, le résultat doit être exactement :
+   Pour la version 30, le résultat doit être exactement :
 
    ```
-   9c6b6849f2f0a64fab598b77c8d28fd217377056dfb65eeb5dc44aa968ebf5f1
+   70d8c053e489953b31b410d0eb5e75ef0441a2a7aad0fcd5a961f2ab25185d87
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
@@ -90,7 +116,7 @@ Battlestate Games n'a pas validé cette application. Comme pour tout outil non o
 
 ## Mises à jour
 
-L'application cherche une nouvelle version au démarrage, puis toutes les 30 minutes, jamais pendant une partie. Elle garde tes réglages et tes quêtes, et refuse tout fichier qui n'a pas été authentifié par l'auteur.
+L'application cherche une nouvelle version au démarrage, puis toutes les 30 minutes. Pendant une partie, elle te prévient seulement : la mise à jour s'installe toute seule quand tu fermes Tarkov. Tu n'as rien à faire. Elle garde tes réglages et tes quêtes, et refuse tout fichier qui n'a pas été authentifié par l'auteur.
 
 ## Désinstaller
 
@@ -103,7 +129,12 @@ Le code n'est pas publié. Cette page contient seulement l'application à télé
 ## Crédits
 
 - Données, images et cartes : [tarkov.dev](https://tarkov.dev). Les plans des cartes sont sous licence CC BY-NC-SA 4.0.
-- Photos des lieux de quête : [wiki Escape from Tarkov](https://escapefromtarkov.fandom.com).
+- Photos des lieux de quête et documents du pass : [wiki Escape from Tarkov](https://escapefromtarkov.fandom.com).
+- Quêtes d'histoire :
+  - Données de [tarkov-data-overlay](https://github.com/tarkovtracker-org/tarkov-data-overlay) par TarkovTracker.org, sous licence [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), adaptées et traduites, reprises depuis [stammtisch-tracker-overlay](https://github.com/miwidot/stammtisch-tracker-overlay).
+  - Emplacements de [tarkov-quest-data](https://github.com/szepiz/tarkov-quest-data).
+  - Informations du [wiki Escape from Tarkov](https://escapefromtarkov.fandom.com) et de ses contributeurs, sous licence [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+  - Emplacements vérifiés avec [tarkov-atlas](https://github.com/xiaodu2638/tarkov-atlas), sous licence MIT.
 - Lien entre les photos et les étapes de quête : [tarkov-atlas](https://github.com/liljasonpham/tarkov-atlas).
 - Suivi des Goons, en lien dans l'application : [goon-tracker.com](https://www.goon-tracker.com).
 
