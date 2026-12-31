@@ -4,9 +4,11 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 31 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 32 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
 
 ## Nouveautés
+
+**Version 32** : le logo d'Exfil Companion s'affiche dans la barre des tâches de Windows.
 
 **Version 31** : des photos de quête manquantes sont revenues, dont la maison à trouver pour The Cult.
 
@@ -93,10 +95,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 31, le résultat doit être exactement :
+   Pour la version 32, le résultat doit être exactement :
 
    ```
-   2ec8dc2d73bcecfa8ab9d431628d8ce42b2db02e77241490477fabb063aa701a
+   0e266425891224e94ba5568c9e0d30c7b7228dd67c987648021e3f029ddf7ac1
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
