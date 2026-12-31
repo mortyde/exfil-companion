@@ -4,9 +4,11 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 34 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 35 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
 
 ## Nouveautés
+
+**Version 35** : la photo de l'endroit exact s'affiche quand tu passes la souris sur un document du pass.
 
 **Version 34** : les quêtes récentes sont ajoutées (The Guiding Hand, saison UNTAR, Noël), et les prochaines arriveront toutes seules. L'application ne les suit pas encore d'elle-même : tu les marques quand tu les prends. Les objectifs restés en anglais sont traduits en français, et les modificateurs saisonniers sont à jour.
 
@@ -99,10 +101,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 34, le résultat doit être exactement :
+   Pour la version 35, le résultat doit être exactement :
 
    ```
-   3180faa84d3dafc0f4aec9b159a1df753e6bee200df9d5ab3283791dc85fa2fa
+   a824fe174317e7ff80a2b3d96f9334183b1b22eb99dfcd96d2d171ed13b15728
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
