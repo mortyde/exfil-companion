@@ -4,9 +4,11 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 
 > **C'est un projet amateur, gratuit et non officiel.** Il n'y a pas d'entreprise derrière. L'application est encore en phase de test : il peut rester des erreurs, et certaines informations peuvent être en retard sur le jeu.
 
-### [Télécharger Exfil Companion 32 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
+### [Télécharger Exfil Companion 33 pour Windows](https://github.com/mortyde/exfil-companion/raw/main/telechargement/ExfilCompanion-Setup.exe)
 
 ## Nouveautés
+
+**Version 33** : les documents du pass de la saison 2 s'affichent de nouveau. La Douane est ajoutée, l'Usine, Point zéro et les Bois sont complétés.
 
 **Version 32** : le logo d'Exfil Companion s'affiche dans la barre des tâches de Windows.
 
@@ -28,7 +30,7 @@ Une application Windows gratuite pour accompagner tes parties d'Escape from Tark
 **Documents du pass, saison 2**
 
 - Ils remplacent ceux de la saison 1. Chaque document a son propre logo sur la carte, que tu peux masquer.
-- Pour l'instant : Point zéro, Usine et Bois. Les autres cartes se rempliront au fur et à mesure que la communauté trouve les emplacements.
+- Pour l'instant : Douane, Usine, Point zéro et Bois. Les autres cartes se rempliront au fur et à mesure que la communauté trouve les emplacements.
 
 **Mises à jour**
 
@@ -95,10 +97,10 @@ Avant d'installer :
    certutil -hashfile ExfilCompanion-Setup.exe SHA256
    ```
 
-   Pour la version 32, le résultat doit être exactement :
+   Pour la version 33, le résultat doit être exactement :
 
    ```
-   0e266425891224e94ba5568c9e0d30c7b7228dd67c987648021e3f029ddf7ac1
+   3aa667277231dd164363d472e3f0dc0a8b4cda5f23acefa89e4913c6246a55e1
    ```
 
    S'il est différent, n'ouvre pas le fichier. Cette vérification prouve que le fichier est bien celui publié ici.
